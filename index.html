@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Surprise 🎉</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* small safety styling (prevents hidden button issues) */
+button {
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+<div class="card">
+
+<h1>🎁 A Special Surprise 🎁</h1>
+<p>Something awesome is waiting...</p>
+
+<button onclick="showPage(2)">Open Gift</button>
+
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+<div class="card">
+
+<h1>👴 Uncle Status Activated</h1>
+
+<p>Another year older,<br>
+officially becoming an uncle 😜</p>
+
+<button onclick="showPage(3)">Continue</button>
+
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+<div class="card">
+
+<h2>🍰 Before The Cake Arrives...</h2>
+
+<p id="typing"></p>
+
+<button onclick="showPage(4)">Bring The Cake</button>
+
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+<div class="card">
+
+<h2>Cake Loading...</h2>
+
+<div class="cake-container">
+
+<div class="layer layer1"></div>
+<div class="layer layer2"></div>
+<div class="layer layer3"></div>
+
+<div class="icing"></div>
+
+<div class="candle">
+<div class="flame" id="flame"></div>
+</div>
+
+</div>
+
+<button onclick="showPage(5)">Looks Delicious 😋</button>
+
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+<div class="card">
+
+<h1>🎉 Wishing you an amazing birthday 🎉</h1>
+
+<img src="friend.jpeg"
+     width="300"
+     height="300"
+     style="border-radius:50%;object-fit:cover;">
+
+<h2>Laxminarayan Reddy</h2>
+
+<button onclick="showPage(6)">Make A Wish ✨</button>
+
+</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="page6">
+<div class="card">
+
+<h1>✨ Make A Wish ✨</h1>
+<p>Click the candle to blow it out.</p>
+
+<div class="big-candle" onclick="blowCandle()">🕯️</div>
+
+<div id="finalMessage"></div>
+
+</div>
+</section>
+
+<!-- AUDIO (FIXED) -->
+<audio id="bgMusic" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON (FIXED ID) -->
+<button id="musicBtn" onclick="toggleMusic()">
+    🎵 Play / Pause Music
+</button>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>

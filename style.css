@@ -1,0 +1,360 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family:Segoe UI,sans-serif;
+
+overflow:hidden;
+
+height:100vh;
+
+/* Soft pastel background */
+
+background:linear-gradient(
+135deg,
+#ffd6e7,
+#ffe9f3,
+#fff5f8
+);
+
+}
+
+.page{
+
+display:none;
+
+height:100vh;
+
+justify-content:center;
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+}
+
+.active{
+
+display:flex;
+
+animation:fade .8s;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.card{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+width:90%;
+max-width:700px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+}
+
+h1,h2{
+color:#ff4f81;
+}
+
+p{
+margin-top:15px;
+font-size:20px;
+line-height:1.7;
+}
+
+button{
+
+padding:15px 30px;
+
+margin-top:25px;
+
+border:none;
+
+background:#ff4f81;
+
+color:white;
+
+font-size:18px;
+
+border-radius:50px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+/* PHOTO */
+
+.photo{
+
+width:250px;
+height:250px;
+
+object-fit:cover;
+
+border-radius:50%;
+
+margin:25px 0;
+
+border:8px solid white;
+
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+
+from{
+box-shadow:0 0 20px #ff4f81;
+}
+
+to{
+box-shadow:
+0 0 60px #ff4f81,
+0 0 100px #ffb6d5;
+}
+
+}
+
+/* Cake */
+
+.cake-container{
+
+position:relative;
+
+width:250px;
+height:280px;
+
+margin:auto;
+margin-top:30px;
+}
+
+.layer{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+opacity:0;
+
+border-radius:10px;
+}
+
+.layer1{
+
+width:220px;
+height:60px;
+
+bottom:0;
+
+background:#d99058;
+
+animation:appear .8s forwards;
+}
+
+.layer2{
+
+width:180px;
+height:55px;
+
+bottom:60px;
+
+background:#e4a56d;
+
+animation:appear .8s 1s forwards;
+}
+
+.layer3{
+
+width:140px;
+height:50px;
+
+bottom:115px;
+
+background:#efb37a;
+
+animation:appear .8s 2s forwards;
+}
+
+.icing{
+
+width:150px;
+height:18px;
+
+background:white;
+
+position:absolute;
+
+left:50%;
+
+bottom:165px;
+
+transform:translateX(-50%);
+
+border-radius:20px;
+
+opacity:0;
+
+animation:appear .8s 3s forwards;
+}
+
+.candle{
+
+width:12px;
+height:45px;
+
+background:white;
+
+position:absolute;
+
+left:50%;
+
+bottom:185px;
+
+transform:translateX(-50%);
+
+opacity:0;
+
+animation:appear .8s 4s forwards;
+}
+
+.flame{
+
+width:18px;
+height:25px;
+
+background:gold;
+
+border-radius:50%;
+
+position:absolute;
+
+top:-22px;
+left:-3px;
+
+animation:flicker .2s infinite alternate;
+}
+
+@keyframes flicker{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.2);
+}
+
+}
+
+@keyframes appear{
+
+from{
+
+opacity:0;
+
+transform:
+translateX(-50%)
+translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:
+translateX(-50%)
+translateY(0);
+
+}
+
+}
+
+.big-candle{
+
+font-size:120px;
+
+cursor:pointer;
+}
+
+#finalMessage{
+
+margin-top:20px;
+
+font-size:22px;
+
+font-weight:bold;
+
+color:#ff4f81;
+}
+
+/* floating stars */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+height:100%;
+
+pointer-events:none;
+}
+@media (max-width: 768px){
+
+    .card{
+        width:90%;
+        padding:20px;
+    }
+
+    .photo{
+        width:220px;
+        height:220px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    h2{
+        font-size:1.4rem;
+    }
+
+    p{
+        font-size:1rem;
+    }
+
+    button{
+        width:100%;
+        max-width:250px;
+        font-size:16px;
+    }
+
+}
